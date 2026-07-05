@@ -1,6 +1,5 @@
 # Correio Digital Angola
 
-Teste
 Plataforma nacional de correspondência digital preparada para operar entre:
 
 - Cidadãos
